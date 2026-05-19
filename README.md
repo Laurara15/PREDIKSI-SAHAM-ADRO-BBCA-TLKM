@@ -128,7 +128,7 @@ Atau buka langsung di **Google Colab** untuk menjalankan tanpa instalasi lokal.
 
 ## 💡 Kesimpulan
 
-Berdasarkan hasil eksperimen, model GRU secara konsisten menghasilkan nilai RMSE dan MAPE terendah dibandingkan LSTM dan Bi-LSTM, sehingga menunjukkan performa prediksi yang lebih baik pada dataset saham Indonesia. Hal ini diduga karena GRU memiliki arsitektur yang lebih sederhana dan jumlah parameter yang lebih sedikit, sehingga lebih efektif dalam menangani data saham Indonesia yang cenderung volatil dan memiliki tingkat noise yang tinggi.
+Berdasarkan hasil eksperimen, model **GRU** secara konsisten menghasilkan nilai RMSE dan MAPE terendah dibandingkan **LSTM dan Bi-LSTM**, sehingga menunjukkan performa prediksi yang lebih baik pada dataset saham Indonesia. Hal ini diduga karena GRU memiliki arsitektur yang lebih sederhana dan jumlah parameter yang lebih sedikit, sehingga lebih efektif dalam menangani data saham Indonesia yang cenderung volatil dan memiliki tingkat noise yang tinggi.
 
 -----
 
